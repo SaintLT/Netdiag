@@ -27,7 +27,7 @@ Standard library only, so there is nothing to install but Python 3.8+.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/netdiag.git
+git clone https://github.com/SaintLT/netdiag.git
 cd netdiag
 pip install -e .
 ```
@@ -196,8 +196,4 @@ Planned improvements include:
 
 ## License
 
-<<<<<<< HEAD
-MIT License. See [LICENSE](LICENSE).
-=======
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
->>>>>>> d4c7e9c (Add MIT license)
